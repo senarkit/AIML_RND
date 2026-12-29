@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Forward Deployed Engineering Roadmap — 13-Day Field and Agentic AI Guide">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="48%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="55%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="90%" cy="25%" r="38%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#gridDots)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowIndigo)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowTeal)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowAmber)"/>
+
+  <!-- Subtle border & top accent strip -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" fill="none" stroke="#334155" stroke-opacity="0.75" stroke-width="1.5"/>
+  <rect x="36" y="0" width="1128" height="4" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Top eyebrow pill -->
+  <g transform="translate(56, 44)">
+    <rect width="268" height="28" rx="14" fill="#1e293b" fill-opacity="0.9" stroke="#475569" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#14b8a6"/>
+    <text x="30" y="18.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.08em" fill="#cbd5e1">AIML_RND  ·  LND/FDE-ROADMAP</text>
+  </g>
+
+  <!-- Right subtle progress badge -->
+  <g transform="translate(964, 44)">
+    <rect width="180" height="28" rx="14" fill="#1e293b" fill-opacity="0.85" stroke="#475569" stroke-width="1"/>
+    <text x="90" y="18.5" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#e2e8f0">13 DAYS  ·  3 TRACKS</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="56" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.02em" fill="#f8fafc">Forward Deployed Engineering</text>
+  <text x="56" y="172" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#94a3b8">Discover the real problem, scope it, prove it, ship it, hand it over, and engineer reliable AI systems.</text>
+
+  <!-- 3 Track Cards at bottom -->
+  <!-- Card 1: Foundation -->
+  <g transform="translate(56, 214)">
+    <rect width="260" height="68" rx="12" fill="#1e1b4b" fill-opacity="0.65" stroke="#6366f1" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="14" y="14" width="6" height="40" rx="3" fill="#818cf8"/>
+    <text x="32" y="31" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#a5b4fc">FOUNDATION  ·  DAY 01</text>
+    <text x="32" y="52" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">What Is an FDE?</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <g stroke="#64748b" stroke-width="2" stroke-linecap="round" fill="none">
+    <line x1="326" y1="248" x2="356" y2="248"/>
+    <polyline points="349,242 356,248 349,254"/>
+  </g>
+
+  <!-- Card 2: Customer Lifecycle -->
+  <g transform="translate(366, 214)">
+    <rect width="366" height="68" rx="12" fill="#134e4a" fill-opacity="0.5" stroke="#14b8a6" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="14" y="14" width="6" height="40" rx="3" fill="#2dd4bf"/>
+    <text x="32" y="31" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#5eead4">CUSTOMER LIFECYCLE  ·  DAYS 02–07</text>
+    <text x="32" y="52" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Discover · Scope · POC · Pilot · Handoff</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <g stroke="#64748b" stroke-width="2" stroke-linecap="round" fill="none">
+    <line x1="742" y1="248" x2="772" y2="248"/>
+    <polyline points="765,242 772,248 765,254"/>
+  </g>
+
+  <!-- Card 3: Technical Depth -->
+  <g transform="translate(782, 214)">
+    <rect width="362" height="68" rx="12" fill="#78350f" fill-opacity="0.45" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="14" y="14" width="6" height="40" rx="3" fill="#fbbf24"/>
+    <text x="32" y="31" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#fcd34d">TECHNICAL DEPTH  ·  DAYS 08–13</text>
+    <text x="32" y="52" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">RAG · Harness · Guardrails · Frameworks</text>
+  </g>
+</svg>
